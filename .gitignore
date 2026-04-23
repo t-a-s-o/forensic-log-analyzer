@@ -1,0 +1,10 @@
+# C++ build artifacts
+*.exe
+*.obj
+*.o
+
+# OS files
+.DS_Store
+
+# VS Code settings
+.vscode/
