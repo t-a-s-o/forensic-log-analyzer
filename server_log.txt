@@ -1,5 +1,17 @@
-2026-04-23 10:00:01 INFO User logged in
-
-2026-04-23 10:05:12 FAILED_LOGIN: Admin
-
-2026-04-23 10:05:15 FAILED_LOGIN: Admin
+2026-04-23 10:00:01 INFO user=jsmith ip=192.168.1.20 Login successful
+2026-04-23 10:05:12 FAILED_LOGIN user=admin ip=203.0.113.45
+2026-04-23 10:05:15 FAILED_LOGIN user=admin ip=203.0.113.45
+2026-04-23 10:05:18 FAILED_LOGIN user=root ip=203.0.113.45
+2026-04-23 10:05:22 FAILED_LOGIN user=admin ip=203.0.113.45
+2026-04-23 10:05:25 FAILED_LOGIN user=administrator ip=203.0.113.45
+2026-04-23 10:05:29 FAILED_LOGIN user=admin ip=203.0.113.45
+2026-04-23 10:12:40 INFO user=mlee ip=192.168.1.34 Login successful
+2026-04-23 10:30:02 FAILED_LOGIN user=mlee ip=192.168.1.34
+2026-04-23 10:30:09 INFO user=mlee ip=192.168.1.34 Login successful
+2026-04-23 11:47:51 FAILED_LOGIN user=backup ip=198.51.100.7
+2026-04-23 11:49:03 FAILED_LOGIN user=backup ip=198.51.100.7
+2026-04-23 11:52:16 FAILED_LOGIN user=backup ip=198.51.100.7
+2026-04-23 12:01:33 WARN disk usage at 85%
+2026-04-23 12:15:00 FAILED_LOGIN: Admin
+corrupted line without a timestamp
+2026-04-23 13:20:44 INFO user=jsmith ip=192.168.1.20 Logout

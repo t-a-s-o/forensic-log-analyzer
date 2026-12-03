@@ -8,3 +8,7 @@
 
 # VS Code settings
 .vscode/
+# Build output and generated reports
+log_analyzer
+log_analyzer.exe
+incident_report.csv
